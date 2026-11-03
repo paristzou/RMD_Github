@@ -243,7 +243,7 @@ ggplot(
   )
 ```
 
-<img src="Word_to_RMarkdown_Practice_files/figure-gfm/gene-expression-plot-1.png" alt="" style="display: block; margin: auto;" />
+<img src="figure-gfm/gene-expression-plot-1.png" alt="" style="display: block; margin: auto;" />
 
 # 5. Expected Output
 
